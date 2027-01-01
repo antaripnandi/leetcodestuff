@@ -13,4 +13,12 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/antaripnandi/leetcodestuff/tree/master/0054-spiral-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/antaripnandi/leetcodestuff/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/antaripnandi/leetcodestuff/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
