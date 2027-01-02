@@ -6,6 +6,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/antaripnandi/leetcodestuff/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/antaripnandi/leetcodestuff/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/antaripnandi/leetcodestuff/tree/master/0066-plus-one) |
 ## Matrix
 |  |
 | ------- |
@@ -27,4 +28,8 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/antaripnandi/leetcodestuff/tree/master/0058-length-of-last-word) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/antaripnandi/leetcodestuff/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
