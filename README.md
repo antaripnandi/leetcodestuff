@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/antaripnandi/leetcodestuff/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/antaripnandi/leetcodestuff/tree/master/0054-spiral-matrix) |
 ## Matrix
 |  |
@@ -16,6 +17,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/antaripnandi/leetcodestuff/tree/master/0035-search-insert-position) |
 | [0278-first-bad-version](https://github.com/antaripnandi/leetcodestuff/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
