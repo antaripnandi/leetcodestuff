@@ -29,6 +29,7 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/antaripnandi/leetcodestuff/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/antaripnandi/leetcodestuff/tree/master/0125-valid-palindrome) |
 ## Math
 |  |
 | ------- |
@@ -38,4 +39,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/antaripnandi/leetcodestuff/tree/master/0069-sqrtx) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/antaripnandi/leetcodestuff/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
